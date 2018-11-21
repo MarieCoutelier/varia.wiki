@@ -15,3 +15,7 @@ Linux d1p-hydratm01.ldi.lan 3.10.0-229.14.1.el7.x86_64 #1 SMP Tue Sep 15 15:05:5
     * SMP Tue Sep 15 15:05:51 UTC 2015 - build date
     * x86_64 x86_64 x86_64 GNU/Linux - supported LInux kernel (64bit)
     * oh, it'S an 3.10 Kernel - super old (2015)
+
+* **Execution script with PBS**
+
+http://www.arc.ox.ac.uk/content/pbs-job-scheduler
