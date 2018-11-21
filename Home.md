@@ -2,7 +2,7 @@
 
 This Wiki replaces the varia Word document by allowing to organize the different tips and tricks in designated sections.
 
-* Bash
+* [Bash](Bash)
 
 * R
   * [R Studio](R_Studio)
@@ -10,4 +10,4 @@ This Wiki replaces the varia Word document by allowing to organize the different
 * [Miniconda](Miniconda)
 
 * Single-cell stuff
-  * Seurat
+  * [Seurat](Seurat)
