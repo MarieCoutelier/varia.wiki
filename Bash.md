@@ -19,3 +19,4 @@ Linux d1p-hydratm01.ldi.lan 3.10.0-229.14.1.el7.x86_64 #1 SMP Tue Sep 15 15:05:5
 * **Execution script with PBS**
 
 http://www.arc.ox.ac.uk/content/pbs-job-scheduler
+https://www.westgrid.ca/files/PBS%20Script_0.pdf
