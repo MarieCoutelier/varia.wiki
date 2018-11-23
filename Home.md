@@ -4,7 +4,7 @@ This Wiki replaces the varia Word document by allowing to organize the different
 
 * [Bash](Bash)
 
-* R
+* [R](R_varia)
   * [R Studio](R_Studio)
 
 * [Miniconda](Miniconda)
