@@ -17,3 +17,9 @@ R tips and tricks
 
 * **R for Datascience** (book tutorial for tidyverse): https://r4ds.had.co.nz
    * *Solutions to the exercises*: https://jrnold.github.io/r4ds-exercise-solutions/
+
+### Lists
+
+* To concatenate, use `c(list1, list2)`. `list(list1, list2)` creates a weird multiple times crossed object.
+
+* To extract lists from tibble: https://stackoverflow.com/questions/40011317/split-into-multiple-subset-of-dataframes-with-dplyrgroup-by
