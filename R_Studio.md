@@ -13,5 +13,5 @@ https://stackoverflow.com/questions/38168020/compile-rmarkdown-outside-of-rstudi
 https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects
 
 * **R Studio Cheat Sheets**
-
-https://www.rstudio.com/resources/cheatsheets/
+  * https://www.rstudio.com/resources/cheatsheets/
+  * RMarkdown for RStudio: https://rmarkdown.rstudio.com/authoring_basics.html
