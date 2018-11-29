@@ -22,4 +22,6 @@ R tips and tricks
 
 * To concatenate, use `c(list1, list2)`. `list(list1, list2)` creates a weird multiple times crossed object.
 
+### Tibbles 
+
 * To extract lists from tibble: https://stackoverflow.com/questions/40011317/split-into-multiple-subset-of-dataframes-with-dplyrgroup-by
