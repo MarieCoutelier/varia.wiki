@@ -2,6 +2,8 @@
 
 Tips and tricks on bash commands
 
+* **Super useful command line explainer**: https://explainshell.com
+
 * **Know about operating system**
 
 `[marie.coutelier@d1p-hydratm01 ~]$ uname -a
