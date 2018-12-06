@@ -16,6 +16,8 @@ R tips and tricks
 * **Cowplot package**: https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
 *TO READ* 
 
+* **Violin plots**: http://www.sthda.com/french/wiki/ggplot2-violin-plot-guide-de-demarrage-rapide-logiciel-r-et-visualisation-de-donnees
+
 ### Courses
 
 * **An Introduction to Statistical and Data Sciences via R**: https://moderndive.com
