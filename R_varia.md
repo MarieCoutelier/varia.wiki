@@ -18,12 +18,18 @@ R tips and tricks
 
 * **Violin plots**: http://www.sthda.com/french/wiki/ggplot2-violin-plot-guide-de-demarrage-rapide-logiciel-r-et-visualisation-de-donnees
 
+* **Heatmaps**: they combine a clustering and a plotting function. Both can be adapted separately more or less easily. A good explanation unmingling both functions: http://stanstrup.github.io/heatmaps.html
+
 ### Courses
 
 * **An Introduction to Statistical and Data Sciences via R**: https://moderndive.com
 
 * **R for Datascience** (book tutorial for tidyverse): https://r4ds.had.co.nz
    * *Solutions to the exercises*: https://jrnold.github.io/r4ds-exercise-solutions/
+
+### Vectors
+
+* To check for duplicate elements: `duplicated` (works also for dataframes)
 
 ### Dataframes
 
