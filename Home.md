@@ -6,6 +6,7 @@ This Wiki replaces the varia Word document by allowing to organize the different
 
 * [R](R_varia)
   * [R Studio](R_Studio)
+  * [dplyr package](dplyr)
 
 * [Miniconda](Miniconda)
 
