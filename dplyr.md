@@ -17,6 +17,10 @@
   * Really nice and self-explanatory graphics: https://r4ds.had.co.nz/relational-data.html
   * Examples in R: http://stat545.com/bit001_dplyr-cheatsheet.html
 
+### `separate` and `unite` functions
+
+Allow to separate and unite either while keeping or discarding the original column, and also to automatically discard pieces of the splitting.
+
 ### `filter` function
 
 * Can be used to get the row with the minimal value in a column (for example after `group_by`): `filter(df.g, x == min(x))`; replaces `arrange %>% slice`, but this will keep all rows matching this criteria while slicing will keep one only
