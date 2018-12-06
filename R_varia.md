@@ -2,6 +2,11 @@
 
 R tips and tricks
 
+### General
+
+* **View all commands in a package**: `lsf.str("package:dplyr")`
+* **View all objects in a package**: `ls("package:dplyr")`
+
 ### Graphs
 
 * **The R graph gallery**: https://www.r-graph-gallery.com
@@ -21,6 +26,8 @@ R tips and tricks
 ### Lists
 
 * To concatenate, use `c(list1, list2)`. `list(list1, list2)` creates a weird multiple times crossed object.
+
+* To make a matrix from list `a` of vectors, use `do.call(rbind, a)`.
 
 ### Tibbles 
 
