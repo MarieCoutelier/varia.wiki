@@ -22,7 +22,7 @@ R tips and tricks
 
 ### Functions
 
-* **Don't** define a function like this: function(x, T, f=f) - recursive default argument reference will occur
+* **Don't** define a function like this: `function(x, T, f=f)` - recursive default argument reference will occur
 ### Courses
 
 * **An Introduction to Statistical and Data Sciences via R**: https://moderndive.com
