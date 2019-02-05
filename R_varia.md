@@ -6,6 +6,7 @@ R tips and tricks
 
 * **View all commands in a package**: `lsf.str("package:dplyr")`
 * **View all objects in a package**: `ls("package:dplyr")`
+* **Loading with lapply**: needs the `.GlobalEnv` var (`lapply(dir("path/", full.names = TRUE), load, .GlobalEnv)`) 
 
 ### Graphs
 
